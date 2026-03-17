@@ -1,0 +1,43 @@
+*{
+ 
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+  
+}
+
+html {
+    background-color: #034972;
+    color: white
+}
+
+h1{
+   text-align: center;
+}
+
+.caja{
+    background-color: #227C9D;
+    min-width: 785px;
+    max-width: 320px;
+    width: 100%;
+    border-radius: 15px; 
+    padding: 3rem;
+    box-shadow: 15px 15px 5px #02273d;
+
+}
+
+body{
+    color: white;
+    font-family: Sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .borde_nombre{
+    border-radius: 5px;
+    background-color: #62b4e3;
+    color: white;
+    font-weight: bold;
+    padding: 1.5rem 3rem;
+  }
